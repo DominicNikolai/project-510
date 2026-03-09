@@ -14,8 +14,7 @@
     z-index: 2;
     position: relative;
   }
-  
-  
+
   :is(.animated, .signature) {
     width: var(--surface-width);
     pointer-events: none;
