@@ -20,11 +20,7 @@
     stroke-dashoffset: 1; */
     /* transition: stroke-dashoffset var(--transition) ease-out; */
   }
-  [popover][data-valid='true']:has(.hold:active) .animated svg path {
-    /* YOU ONLY NEED THIS IF YOU RELY ON STROKE_DASH and PATHLENGTH */
-    /* stroke-dashoffset: 0;
-    transition-duration: calc(var(--sign-on, 0.2) * 1s); */
-  }
+  
   :is(.animated, .signature) {
     width: var(--surface-width);
     pointer-events: none;
