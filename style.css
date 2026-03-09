@@ -14,12 +14,7 @@
     z-index: 2;
     position: relative;
   }
-  .animated svg path {
-    /* YOU ONLY NEED THIS IF YOU RELY ON STROKE_DASH and PATHLENGTH */
-    /* stroke-dasharray: 1;
-    stroke-dashoffset: 1; */
-    /* transition: stroke-dashoffset var(--transition) ease-out; */
-  }
+  
   
   :is(.animated, .signature) {
     width: var(--surface-width);
