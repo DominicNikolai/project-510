@@ -72,8 +72,8 @@
   }
 
   [popover][data-valid='true'][data-signing='true'] .status {
-    transition-duration: calc((var(--sign-on, 0.2) * var(--timescale, 1)) * 1s),
-      var(--transition);
+    transition-duration:
+      calc((var(--sign-on, 0.2) * var(--timescale, 1)) * 1s), var(--transition);
     clip-path: inset(-100% 0 0 0);
   }
 
@@ -102,7 +102,8 @@
       inset: 0;
       color: hsl(140 90% 30%);
       clip-path: inset(-100% 100% 0 0);
-      transition: clip-path var(--transition) ease-out,
+      transition:
+        clip-path var(--transition) ease-out,
         translate var(--transition) var(--delay) ease-out;
     }
 
@@ -137,7 +138,8 @@
     --surface-width: 380px;
     --surface-height: 200px;
     --shadow-color: 0 0% 0%;
-    --shadow: 0px 0.5px 0.6px hsl(var(--shadow-color) / 0.07),
+    --shadow:
+      0px 0.5px 0.6px hsl(var(--shadow-color) / 0.07),
       0px 1.7px 2.2px -0.4px hsl(var(--shadow-color) / 0.09),
       0px 3.2px 4.1px -0.7px hsl(var(--shadow-color) / 0.11),
       -0.1px 6.1px 7.8px -1.1px hsl(var(--shadow-color) / 0.13),
@@ -168,7 +170,7 @@
     width: var(--surface-width);
     max-width: calc(100vw - 2rem);
     height: var(--surface-height);
-/*     height: fit-content; */
+    /*     height: fit-content; */
     border-radius: 6px;
     margin: 0;
     inset: unset;
@@ -479,8 +481,9 @@
     display: grid;
     place-items: center;
     min-height: 100vh;
-    font-family: 'Inter', 'SF Pro Text', 'SF Pro Icons', 'AOS Icons',
-      'Helvetica Neue', Helvetica, Arial, sans-serif, system-ui;
+    font-family:
+      'Inter', 'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue',
+      Helvetica, Arial, sans-serif, system-ui;
   }
 
   body::before {
@@ -490,11 +493,8 @@
     height: 100vh;
     width: 100vw;
     position: fixed;
-    background: linear-gradient(
-          90deg,
-          var(--line) 1px,
-          transparent 1px var(--size)
-        )
+    background:
+      linear-gradient(90deg, var(--line) 1px, transparent 1px var(--size))
         calc(var(--size) * 0.36) 50% / var(--size) var(--size),
       linear-gradient(var(--line) 1px, transparent 1px var(--size)) 0%
         calc(var(--size) * 0.32) / var(--size) var(--size);
